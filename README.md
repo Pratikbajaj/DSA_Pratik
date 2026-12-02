@@ -14,6 +14,7 @@
 | [0596-classes-with-at-least-5-students](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0596-classes-with-at-least-5-students) |
 | [1068-product-sales-analysis-i](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1068-product-sales-analysis-i) |
 | [1148-article-views-i](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1148-article-views-i) |
+| [1193-monthly-transactions-i](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1193-monthly-transactions-i) |
 | [1280-students-and-examinations](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1280-students-and-examinations) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
