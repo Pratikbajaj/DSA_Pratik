@@ -1,0 +1,2 @@
+# Write your MySQL query statement below
+select DATE_FORMAT(trans_date,'%Y-%m') month ,country,count(trans_date) trans_count,SUM(state='approved') approved_count,sum(amount) trans_total_amount,sum((state='approved')*amount) approved_total_amount from transactions group by month,country ;
