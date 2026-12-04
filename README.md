@@ -67,6 +67,7 @@
 | [0056-merge-intervals](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0128-longest-consecutive-sequence](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0164-maximum-gap](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0164-maximum-gap) |
@@ -199,6 +200,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0128-longest-consecutive-sequence) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0217-contains-duplicate) |
@@ -391,4 +393,8 @@
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0173-binary-search-tree-iterator) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
