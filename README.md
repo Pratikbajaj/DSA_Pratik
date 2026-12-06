@@ -119,6 +119,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0389-find-the-difference](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0414-third-maximum-number) |
 | [0506-relative-ranks](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0506-relative-ranks) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
@@ -131,6 +132,7 @@
 | [0049-group-anagrams](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0058-length-of-last-word) |
 | [0316-remove-duplicate-letters](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0316-remove-duplicate-letters) |
+| [0389-find-the-difference](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0389-find-the-difference) |
 | [1021-remove-outermost-parentheses](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1021-remove-outermost-parentheses) |
 ## Stack
 |  |
@@ -209,6 +211,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0389-find-the-difference](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0389-find-the-difference) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Binary Search
 |  |
@@ -226,6 +229,7 @@
 | ------- |
 | [0136-single-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0268-missing-number) |
+| [0389-find-the-difference](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0389-find-the-difference) |
 ## Divide and Conquer
 |  |
 | ------- |
