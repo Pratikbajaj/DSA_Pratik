@@ -1,18 +1,14 @@
 class Solution {
 public:
     char findTheDifference(string s, string t) {
-        unordered_map<char,int> a;
-        for(char c:t){
-            a[c]++;
+        int sum1=0;
+        int sum2=0;
+        for(int i=0;i<s.size();i++){
+            sum1 += s[i];
         }
-        for(char c:s){
-            a[c]--;
+        for(int i=0;i<t.size();i++){
+            sum2 += t[i];
         }
-        for(auto &[ch,cnt]:a){
-            if(cnt==1){
-                return ch;
-            }
-        }
-        return 0;
+        return sum2-sum1;
     }
 };
