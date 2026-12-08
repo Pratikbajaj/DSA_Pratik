@@ -92,6 +92,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1929-concatenation-of-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1929-concatenation-of-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -382,6 +383,7 @@
 | ------- |
 | [0735-asteroid-collision](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0735-asteroid-collision) |
 | [0946-validate-stack-sequences](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0946-validate-stack-sequences) |
+| [1929-concatenation-of-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1929-concatenation-of-array) |
 ## Matrix
 |  |
 | ------- |
