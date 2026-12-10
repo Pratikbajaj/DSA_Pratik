@@ -94,6 +94,7 @@
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1929-concatenation-of-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1929-concatenation-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -217,6 +218,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0389-find-the-difference) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2295-replace-elements-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/2295-replace-elements-in-an-array) |
 ## Binary Search
 |  |
 | ------- |
@@ -387,6 +389,7 @@
 | [0735-asteroid-collision](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0735-asteroid-collision) |
 | [0946-validate-stack-sequences](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0946-validate-stack-sequences) |
 | [1929-concatenation-of-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1929-concatenation-of-array) |
+| [2295-replace-elements-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/2295-replace-elements-in-an-array) |
 ## Matrix
 |  |
 | ------- |
