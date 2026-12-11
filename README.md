@@ -125,6 +125,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0389-find-the-difference](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0389-find-the-difference) |
 | [0414-third-maximum-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0414-third-maximum-number) |
+| [0451-sort-characters-by-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0506-relative-ranks) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1636-sort-array-by-increasing-frequency) |
@@ -137,6 +138,7 @@
 | [0058-length-of-last-word](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0058-length-of-last-word) |
 | [0316-remove-duplicate-letters](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0316-remove-duplicate-letters) |
 | [0389-find-the-difference](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0389-find-the-difference) |
+| [0451-sort-characters-by-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0451-sort-characters-by-frequency) |
 | [1021-remove-outermost-parentheses](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1021-remove-outermost-parentheses) |
 ## Stack
 |  |
@@ -217,6 +219,7 @@
 | [0349-intersection-of-two-arrays](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0389-find-the-difference](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0389-find-the-difference) |
+| [0451-sort-characters-by-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0451-sort-characters-by-frequency) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2295-replace-elements-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/2295-replace-elements-in-an-array) |
 ## Binary Search
@@ -328,6 +331,7 @@
 | ------- |
 | [0164-maximum-gap](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0164-maximum-gap) |
 | [0347-top-k-frequent-elements](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0347-top-k-frequent-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0451-sort-characters-by-frequency) |
 ## Radix Sort
 |  |
 | ------- |
@@ -341,6 +345,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0347-top-k-frequent-elements) |
+| [0451-sort-characters-by-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0451-sort-characters-by-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
@@ -362,6 +367,7 @@
 | [0215-kth-largest-element-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0215-kth-largest-element-in-an-array) |
 | [0347-top-k-frequent-elements](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0451-sort-characters-by-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0451-sort-characters-by-frequency) |
 | [0506-relative-ranks](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0506-relative-ranks) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Greedy
