@@ -142,6 +142,7 @@
 | [0389-find-the-difference](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0389-find-the-difference) |
 | [0451-sort-characters-by-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0451-sort-characters-by-frequency) |
 | [1021-remove-outermost-parentheses](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1021-remove-outermost-parentheses) |
+| [1844-replace-all-digits-with-characters](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1844-replace-all-digits-with-characters) |
 ## Stack
 |  |
 | ------- |
