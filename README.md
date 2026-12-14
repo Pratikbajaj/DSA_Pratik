@@ -104,6 +104,7 @@
 | [0042-trapping-rain-water](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0042-trapping-rain-water) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0125-valid-palindrome) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0160-intersection-of-two-linked-lists) |
 | [0344-reverse-string](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0349-intersection-of-two-arrays) |
@@ -137,6 +138,7 @@
 | [0032-longest-valid-parentheses](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0032-longest-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0058-length-of-last-word) |
+| [0125-valid-palindrome](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0125-valid-palindrome) |
 | [0316-remove-duplicate-letters](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0316-remove-duplicate-letters) |
 | [0344-reverse-string](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0344-reverse-string) |
 | [0389-find-the-difference](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0389-find-the-difference) |
