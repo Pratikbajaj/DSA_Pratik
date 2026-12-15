@@ -33,6 +33,7 @@
 | [0268-missing-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0509-fibonacci-number) |
+| [1903-largest-odd-number-in-string](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1903-largest-odd-number-in-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -145,6 +146,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0451-sort-characters-by-frequency) |
 | [1021-remove-outermost-parentheses](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1021-remove-outermost-parentheses) |
 | [1844-replace-all-digits-with-characters](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1844-replace-all-digits-with-characters) |
+| [1903-largest-odd-number-in-string](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1903-largest-odd-number-in-string) |
 ## Stack
 |  |
 | ------- |
@@ -379,6 +381,7 @@
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0316-remove-duplicate-letters) |
+| [1903-largest-odd-number-in-string](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1903-largest-odd-number-in-string) |
 ## Monotonic Stack
 |  |
 | ------- |
