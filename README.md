@@ -94,6 +94,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1636-sort-array-by-increasing-frequency) |
+| [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/2295-replace-elements-in-an-array) |
 ## Two Pointers
