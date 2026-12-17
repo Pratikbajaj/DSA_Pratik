@@ -29,6 +29,7 @@
 | [0007-reverse-integer](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0009-palindrome-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0189-rotate-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0507-perfect-number) |
@@ -75,6 +76,7 @@
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0164-maximum-gap](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0204-count-primes) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0215-kth-largest-element-in-an-array) |
 | [0217-contains-duplicate](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0217-contains-duplicate) |
@@ -108,6 +110,7 @@
 | [0088-merge-sorted-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0125-valid-palindrome) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0350-intersection-of-two-arrays-ii) |
