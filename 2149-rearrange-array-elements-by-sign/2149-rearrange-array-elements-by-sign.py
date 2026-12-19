@@ -3,7 +3,7 @@ class Solution:
         res = [0]*len(nums)
         pos,neg = 0,1
         for x in nums:
-            if x > 0 :
+            if x >= 0 :
                 res[pos] = x
                 pos+=2
             else:
