@@ -69,6 +69,7 @@
 | [0042-trapping-rain-water](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0088-merge-sorted-array) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -110,6 +111,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0042-trapping-rain-water) |
+| [0075-sort-colors](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0075-sort-colors) |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0082-remove-duplicates-from-sorted-list-ii) |
 | [0088-merge-sorted-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0125-valid-palindrome) |
@@ -127,6 +129,7 @@
 | [0018-4sum](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0088-merge-sorted-array) |
 | [0164-maximum-gap](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0169-majority-element) |
@@ -429,6 +432,7 @@
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0075-sort-colors) |
 ## Iterator
 |  |
 | ------- |
@@ -449,4 +453,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0084-largest-rectangle-in-histogram) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
