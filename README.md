@@ -41,6 +41,7 @@
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0042-trapping-rain-water) |
+| [0152-maximum-product-subarray](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -77,6 +78,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0136-single-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0152-maximum-product-subarray) |
 | [0164-maximum-gap](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0189-rotate-array) |
