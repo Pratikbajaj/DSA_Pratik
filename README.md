@@ -29,6 +29,7 @@
 | [0002-add-two-numbers](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0009-palindrome-number) |
+| [0069-sqrtx](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0069-sqrtx) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0204-count-primes) |
@@ -258,6 +259,7 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -469,4 +471,8 @@
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0075-sort-colors) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
