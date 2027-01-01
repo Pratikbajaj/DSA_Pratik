@@ -107,6 +107,7 @@
 | [1381-design-a-stack-with-increment-operation](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1381-design-a-stack-with-increment-operation) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1539-kth-missing-positive-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1539-kth-missing-positive-number) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1929-concatenation-of-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1929-concatenation-of-array) |
@@ -273,6 +274,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/0704-binary-search) |
+| [1539-kth-missing-positive-number](https://github.com/Pratikbajaj/DSA_Pratik/tree/master/1539-kth-missing-positive-number) |
 ## Bit Manipulation
 |  |
 | ------- |
